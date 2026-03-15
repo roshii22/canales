@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1,TNT Sports
+http://192.168.1.14:8085/player.7340662
+#EXTINF:-1,TyC Sports
+http://192.168.1.14:8085/player.7340132
+#EXTINF:-1,ESPN Premium
+http://192.168.1.14:8085/player.7406197
